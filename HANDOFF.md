@@ -7,7 +7,7 @@
 
 新しいチャットで作業を再開する人（AIでも人でも）が、このファイル1本で状況を把握し、
 すぐ手を動かせることを目標に書いている。詳しい経緯・決定理由は
-`Obsidian Vault/Projects/五大陸テーマパーク物語.md` の Decision Log を見ること
+`2000_knowledge/Projects/五大陸テーマパーク物語.md` の Decision Log を見ること
 （このファイルは「今どうなっているか」、Vaultは「なぜそうしたか」の記録）。
 
 ## これは何か
@@ -168,8 +168,8 @@ v0.4で完了: タイトル画面／建物内部の見た目強化（4隅家具�
 
 ## 外部脳（Vault）との関係
 
-このフォルダの親（`projects/`）には`Obsidian Vault/`という複数AI共有の
-外部脳がある。作業開始時は`Obsidian Vault/CLAUDE.md`（憲法）→
-`Obsidian Vault/Profile/Current State.md`→`Obsidian Vault/Projects/五大陸テーマパーク物語.md`
+このフォルダの親（`projects/`）には`2000_knowledge/`という複数AI共有の
+外部脳がある。作業開始時は`2000_knowledge/CLAUDE.md`（憲法）→
+`2000_knowledge/Profile/Current State.md`→`2000_knowledge/Projects/五大陸テーマパーク物語.md`
 の順で読むこと。重要な決定・ミス・教訓はコード側でなくこのVaultノートのDecision Logに追記する。
-セッションの終わりには`Obsidian Vault/Sessions/2026-07.md`に数行の足跡を残す。
+セッションの終わりには`2000_knowledge/Sessions/2026-07.md`に数行の足跡を残す。
